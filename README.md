@@ -242,6 +242,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[ScreenshotMCP](https://github.com/upnorthmedia/ScreenshotMCP/)** - Capture website screenshots including full page, elements, and device specific sizes.
 - **[ScreenshotOne](https://github.com/screenshotone/mcp/)** - Render website screenshots with [ScreenshotOne](https://screenshotone.com/)
 - **[Semgrep](https://github.com/semgrep/mcp)** - Enable AI agents to secure code with [Semgrep](https://semgrep.dev/).
+- **[SignerScan](https://github.com/benkelaya/signerscan-mcp)** - Official remote MCP server for [SignerScan](https://signerscan.com) (`https://mcp.signerscan.com/mcp`, OAuth 2.1, 18 tools): real-time multi-chain EVM governance, proxy upgrades, Safe multisig quorums, centralization risk scores, and live USDT/USDC blacklist checks.
 - **[Sentry](https://github.com/getsentry/sentry-mcp)** - Official MCP server for [Sentry](https://sentry.io).
 - **[SingleStore](https://github.com/singlestore-labs/mcp-server-singlestore)** - Interact with the SingleStore database platform
 - **[SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp)** - Create presentations and PowerPoints using AI and SlideSpeak MCP
